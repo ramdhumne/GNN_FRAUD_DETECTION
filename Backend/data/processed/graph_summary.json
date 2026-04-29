@@ -1,0 +1,31 @@
+{
+  "num_nodes": 250,
+  "num_edges": 777,
+  "density": 0.012481927710843374,
+  "num_weakly_connected_components": 2,
+  "degree_mean": 6.216,
+  "degree_median": 6.0,
+  "degree_max": 23,
+  "in_degree_mean": 3.108,
+  "out_degree_mean": 3.108,
+  "num_fraud_nodes": 6,
+  "num_legit_nodes": 244,
+  "fraud_rate_pct": 2.4,
+  "tensor_shapes": {
+    "x": [
+      250,
+      21
+    ],
+    "edge_index": [
+      2,
+      800
+    ],
+    "edge_attr": [
+      800,
+      3
+    ],
+    "y": [
+      250
+    ]
+  }
+}
